@@ -1,0 +1,36 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Local datasets & Hugging Face / model artifacts (hosted on Hugging Face Hub)
+saved_models_fashion/
+saved_models_stock/
+saved_models_nextword/
+*.keras
+*.h5
+*.pkl
+*.joblib
+*.model
+*.npy
+*.csv
+*.xls
+*.xlsx
+*.txt
+!requirements.txt
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
